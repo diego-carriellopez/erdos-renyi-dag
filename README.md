@@ -4,9 +4,8 @@ An interactive web visualization that explains **Sparse Erdos-Renyi Directed Acy
 
 ## Live Demo
 
-[View the interactive explainer](https://YOUR-USERNAME.github.io/erdos-renyi-dag/)
+[View the interactive explainer](https://diego-carriellopez.github.io/erdos-renyi-dag/)
 
-*(Replace YOUR-USERNAME with your GitHub username)*
 
 ## What's Inside
 
@@ -40,7 +39,7 @@ Random DAGs model real-world dependency structures in:
 
 ## Author
 
-Built by **Diego** - Senior Data Scientist working on industrial IoT data pipelines.
+Built by **Diego Carriel** - Senior Data Scientist working on industrial IoT data pipelines.
 
 ## License
 
